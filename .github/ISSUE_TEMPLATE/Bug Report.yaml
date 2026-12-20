@@ -1,0 +1,112 @@
+name: "Bug Report"
+description: "Report a bug or defect in CascadeGeometryLight headers, bindings, or behavior"
+labels: ["2. Bug", "0. New"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please provide the following information:**
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language / Surface
+      description: "Select the affected language interface"
+      options:
+        - C (C11 ABI)
+        - C++17
+        - Python
+        - C# (.NET)
+        - Node.js (TypeScript)
+        - WebAssembly (TypeScript)
+        - Rust
+        - Go
+        - Java
+        - Swift
+        - Multiple / All
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module
+      description: "Select the affected module"
+      options:
+        - core
+        - geom
+        - topo
+        - prim
+        - bool
+        - text
+        - mesh
+        - heal
+        - de
+        - io_brep
+        - io_step
+        - io_iges
+        - io_stl
+        - io_obj
+        - io_gltf
+        - io_vrml
+        - io_ply
+        - viz
+        - Other / Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "A detailed description of the bug"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+      description: "What you expected to happen"
+    validations:
+      required: true
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual Behavior
+      description: "What actually happened (include status codes or error messages if applicable)"
+    validations:
+      required: true
+  - type: textarea
+    id: sample_code
+    attributes:
+      label: Reproducer or Header Reference
+      description: "Provide a minimal code sample, affected symbol names, or header/binding file paths"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System / Environment
+      description: "Select the operating system or environment"
+      options:
+        - Linux
+        - Windows
+        - macOS
+        - Browser (WebAssembly)
+        - Not applicable (header / API review)
+    validations:
+      required: true
+  - type: input
+    id: toolchain
+    attributes:
+      label: Compiler / Runtime Version
+      description: "Optional: compiler, language runtime, or browser version (e.g. GCC 13, Python 3.12, .NET 8, Node 20)"
+  - type: textarea
+    id: additional_files
+    attributes:
+      label: Additional Context or Files
+      description: "Attach non-confidential sample models, logs, or screenshots if relevant"
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Submission Terms
+      options:
+        - label: I confirm this report contains no confidential or third-party proprietary material, and OCCT3D may use this feedback to improve CascadeGeometryLight without obligation or confidentiality.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CascadeGeometryLight Product Page
+    url: https://occt3d.com/cascade-family/light/
+    about: Overview of CascadeGeometryLight, supported languages, modules, and viewers
+  - name: Cascade Family
+    url: https://occt3d.com/cascade-family/
+    about: Explore CascadeGeometry, CascadeGeometryLight, CascadeScope, and CascadeWorkspace
+  - name: Contact OCCT3D
+    url: https://occt3d.com/contact/?topic=general
+    about: Product inquiries, organization access requests, and direct questions for OCCT3D

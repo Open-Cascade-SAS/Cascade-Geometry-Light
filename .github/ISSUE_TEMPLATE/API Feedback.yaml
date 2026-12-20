@@ -1,0 +1,54 @@
+name: "API & Binding Feedback"
+description: "Share feedback on C ABI ergonomics, naming, header hygiene, or language-binding idioms"
+labels: ["2. Feedback", "0. New"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please provide the following information:**
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language / Surface
+      description: "Select the language interface your feedback applies to"
+      options:
+        - C (C11 ABI)
+        - C++17
+        - Python
+        - C# (.NET)
+        - Node.js (TypeScript)
+        - WebAssembly (TypeScript)
+        - Rust
+        - Go
+        - Java
+        - Swift
+        - All languages
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Header, File, or Symbol(s)
+      description: "File path(s) or function/type names in this preview repository"
+      placeholder: "e.g. include/cgl/cgl_topo.h, cgl_graph_nodes"
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: "What felt unclear, awkward, inconsistent, or hard to use?"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Improvement
+      description: "Optional: how would you prefer this signature, type, or idiom to look?"
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Submission Terms
+      options:
+        - label: I confirm this feedback contains no confidential or third-party proprietary material, and OCCT3D may use this feedback to improve CascadeGeometryLight without obligation or confidentiality.
+          required: true

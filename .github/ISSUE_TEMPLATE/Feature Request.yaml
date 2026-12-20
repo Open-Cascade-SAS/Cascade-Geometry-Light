@@ -1,0 +1,91 @@
+name: "Feature Request"
+description: "Request a new feature, operation, or workflow for CascadeGeometryLight"
+labels: ["2. Enhancement", "0. New"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please provide the following information:**
+  - type: dropdown
+    id: language
+    attributes:
+      label: Target Language(s)
+      description: "Which language interface(s) would use this feature?"
+      multiple: true
+      options:
+        - C (C11 ABI)
+        - C++17
+        - Python
+        - C# (.NET)
+        - Node.js (TypeScript)
+        - WebAssembly (TypeScript)
+        - Rust
+        - Go
+        - Java
+        - Swift
+        - All languages
+  - type: dropdown
+    id: module
+    attributes:
+      label: Module / Area
+      description: "Select the closest module or area"
+      options:
+        - core
+        - geom
+        - topo
+        - prim
+        - bool
+        - text
+        - mesh
+        - heal
+        - de
+        - io_brep
+        - io_step
+        - io_iges
+        - io_stl
+        - io_obj
+        - io_gltf
+        - io_vrml
+        - io_ply
+        - viz
+        - New module / Cross-cutting
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "A detailed description of the requested feature or operation"
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case
+      description: "Describe the real engineering or application workflow this supports"
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_api
+    attributes:
+      label: Proposed API or Example Usage
+      description: "Optional: sketch how you would like to call this in C or your preferred language"
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits
+      description: "Explain the benefits of adding this capability"
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: "Any additional context, constraints, or related symbols"
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Submission Terms
+      options:
+        - label: I confirm this request contains no confidential or third-party proprietary material, and OCCT3D may use this feedback to improve CascadeGeometryLight without obligation or confidentiality.
+          required: true
